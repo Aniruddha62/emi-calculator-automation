@@ -5,8 +5,6 @@ It demonstrates basic financial calculation validation using data-driven testing
 
 The main goal of this project was to understand how EMI calculations work and how automation frameworks can be structured using Java and TestNG.
 
----
-
 # Tech Stack
 - Java
 - Maven
@@ -14,16 +12,12 @@ The main goal of this project was to understand how EMI calculations work and ho
 - Apache POI (Excel handling)
 - Properties configuration file
 
----
-
 ## ✨ Features
 - EMI calculation logic validation
 - Data-driven testing using Excel file
 - TestNG test execution
 - Configuration management using properties file
 - Structured Maven project
-
----
 
 ## 🧮 EMI Formula Used
 EMI is calculated using the standard formula:
@@ -35,8 +29,6 @@ Where:
 - R = Monthly Interest Rate
 - N = Loan Tenure (in months)
 
----
-
 ## 🛠 How to Run
 
 ### 1️⃣ Install Dependencies
@@ -44,15 +36,11 @@ Where:
 Make sure Maven is installed.
 Or run using `testng.xml`.
 
----
-
 ## 📊 Data-Driven Testing
 
 - Test data is stored in `EmiDetails.xlsx`
 - Loan amount, interest rate, and tenure values are read dynamically
 - Multiple scenarios are validated using TestNG
-
----
 
 ## 🌱 Learning Outcomes
 
@@ -64,8 +52,6 @@ Through this project, I practiced:
 - Using configuration files
 - Structuring automation test cases
 
----
-
 ## 🔮 Future Improvements
 
 - Add edge case validation
@@ -74,11 +60,7 @@ Through this project, I practiced:
 - Integrate with CI/CD pipeline
 - Add exception handling improvements
 
----
-
 ## 👨‍💻 Author
 
 **ANIRUDDHA BHATTACHARYYA**
-
-This project was built as a learning exercise to understand financial calculations and automation framework structure using Java and TestNG.
 
