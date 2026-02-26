@@ -8,7 +8,6 @@ The main goal of this project was to understand how EMI calculations work and ho
 ---
 
 # Tech Stack
-
 - Java
 - Maven
 - TestNG
@@ -18,7 +17,6 @@ The main goal of this project was to understand how EMI calculations work and ho
 ---
 
 ## ✨ Features
-
 - EMI calculation logic validation
 - Data-driven testing using Excel file
 - TestNG test execution
@@ -28,7 +26,6 @@ The main goal of this project was to understand how EMI calculations work and ho
 ---
 
 ## 🧮 EMI Formula Used
-
 EMI is calculated using the standard formula:
 
 EMI = [P × R × (1 + R)^N] / [(1 + R)^N – 1]
