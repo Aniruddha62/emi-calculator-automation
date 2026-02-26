@@ -7,7 +7,7 @@ The main goal of this project was to understand how EMI calculations work and ho
 
 ---
 
-## 🚀 Tech Stack
+# Tech Stack
 
 - Java
 - Maven
